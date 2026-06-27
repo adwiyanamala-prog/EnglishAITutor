@@ -1,0 +1,6 @@
+{
+  "name": "EnglishAI Tutor",
+  "description": "An AI-powered English learning ecosystem that helps children, students, and professionals improve spoken English, pronunciation, grammar, and fluency with real-time feedback and progress tracking.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

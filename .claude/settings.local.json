@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(npx tsc *)",
+      "Bash(awk 'NR>=3640 && NR<=3680' src/App.tsx)",
+      "Bash(awk -F: '$1>=3600 && $1<=3700')",
+      "Bash(awk 'NR>=3712 && /motion.div>/ {print NR\": \"$0}' src/App.tsx)",
+      "Skill(update-config)"
+    ]
+  }
+}
